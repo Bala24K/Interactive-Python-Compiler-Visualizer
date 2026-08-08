@@ -1,0 +1,48 @@
+# ==============================================================================
+# Standard .gitignore for Full-Stack Compiler Workspace
+# Ignores IDE configs, build artifacts, and dependency folders
+# ==============================================================================
+
+# --- IDE & Personal Editor Folders ---
+.idea/
+.vscode/
+*.iml
+*.iws
+*.ipr
+.project
+.classpath
+.settings/
+.DS_Store
+Thumbs.db
+
+# --- Node / JavaScript Dependencies & Builds (Frontend & MiddleWare) ---
+**/node_modules/
+**/dist/
+**/build/
+.npm
+npm-debug.log*
+yarn-debug.log*
+yarn-error.log*
+.pnpm-debug.log*
+
+# --- Java & Maven Build Outputs (CompilerBackend) ---
+**/target/
+*.class
+*.jar
+*.war
+*.ear
+*.nar
+*.zip
+*.tar.gz
+*.rar
+
+# --- Environment & Local Configs ---
+.env
+.env.local
+.env.*.local
+
+# --- Logs & Crash Dumps ---
+logs/
+*.log
+*.tmp
+*.bak
